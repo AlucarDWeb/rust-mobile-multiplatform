@@ -1,0 +1,48 @@
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Rust
+target/
+**/*.rs.bk
+Cargo.lock
+
+# iOS / Xcode
+*.xcuserstate
+xcuserdata/
+DerivedData/
+build/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.ipa
+*.dSYM.zip
+*.dSYM
+Pods/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Android
+*.iml
+.gradle/
+local.properties
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.externalNativeBuild/
+.cxx/
+captures/
+*.apk
+*.ap_
+*.aab
+**/build/
+
+# UniFFI generated
+*.so
+*.a
+*.dylib
